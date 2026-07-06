@@ -1,0 +1,10 @@
+streamlit
+langchain
+langgraph
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-ollama
+sqlalchemy
+psycopg2-binary
+python-dotenv
